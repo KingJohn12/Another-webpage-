@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+    <title>Document</title>
+
+
+</head>
+<body>
+
+    <nav class>
+         <ul class="sidebar">
+        <li onclick=closeSideBar()> <a href="#"> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg> </a></li>
+        <li> <a href="#"> Home </a></li>
+        <li> <a href="#"> Art </a></li>
+        <li> <a href="#"> Forum </a></li>
+        <li> <a href="#"> Contact </a></li>
+        </ul>
+        <ul>
+        <li> <a href="#"> Coding2Go </a></li>
+        <li class = "hideOnMobile"> <a href="#"> Home </a></li>
+        <li class = "hideOnMobile"> <a href="#"> Art </a></li>
+        <li class = "hideOnMobile"> <a href="#"> Forum </a></li>
+        <li class = "hideOnMobile"> <a href="#"> Contact </a></li>
+        <li class = "menu-button" onclick=showSideBar()> <a href="#"> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg> </a></li>
+        </ul>
+       
+
+
+
+    </nav>
+        <script>
+            function showSideBar(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'flex'
+            }
+            function closeSideBar(){
+                 const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'none'
+            }
+        </script>
+</body>
+</html>
